@@ -33,4 +33,6 @@ public class Pokemon {
     @ManyToOne(fetch = FetchType.LAZY, optional = false)
     @JoinColumn(name = "entrenador_id")
     private Entrenador entrenador;
+
+
 }
