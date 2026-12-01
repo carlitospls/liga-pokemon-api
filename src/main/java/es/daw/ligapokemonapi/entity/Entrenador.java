@@ -1,3 +1,5 @@
+package es.daw.ligapokemonapi.entity;
+
 import jakarta.persistence.*;
 import lombok.*;
 
